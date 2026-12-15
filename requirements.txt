@@ -1,6 +1,6 @@
 django==6.1.4
 django-environ==0.14.0
-environs==15.2.0
+environs==15.3.0
 loguru==0.8.0
 openai==3.66.0
 pre-commit==4.7.0
